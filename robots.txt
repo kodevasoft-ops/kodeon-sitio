@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kodeon.onrender.com/sitemap.xml

@@ -1,0 +1,9 @@
+# Kodeon
+> Lector de comentarios para TikTok Live con voz neuronal en español, hecho por KodevaSoft (Cúcuta, Colombia).
+
+Kodeon lee en voz alta los comentarios de un live, agrupa las preguntas frecuentes (precio, talla, envío), modera spam y enlaces, y avisa con sonidos que solo escucha el vendedor. No publica nada en TikTok sin que el usuario lo haga.
+Kodeon básico viene incluido con Kontia ERP (1 usuario activo a la vez). Más usuarios simultáneos: plan Kodeon aparte, cotizado por WhatsApp.
+
+- Contacto: WhatsApp +57 317 448 5239 · kodevasoft@gmail.com
+- Privacidad: privacidad.html
+- Términos: terminos.html

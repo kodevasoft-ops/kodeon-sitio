@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: kodeon
+    runtime: static
+    repo: https://github.com/kodevasoft-ops/kodeon-sitio
+    branch: main
+    staticPublishPath: .
+    autoDeploy: true
